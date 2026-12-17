@@ -246,7 +246,7 @@
         <pre class="example">
 &lt;!-- player.html --&gt;
 &lt;!-- The video element with custom controls that supports remote playback. --&gt;
-&lt;video id="videoElement" src="https://example.org/media.ext" /&gt;
+&lt;video id="videoElement" src="https://example.org/media.ext"&gt;&lt;/video&gt;
 &lt;button id="deviceBtn" style="display: none;"&gt;Pick device&lt;/button&gt;
 &lt;script&gt;
   // The "Pick device" button is visible if at least one remote playback device is available.
@@ -282,7 +282,7 @@
       .then(updateRemotePlaybackState);
       // Otherwise, the user cancelled the selection UI or no screens were found.
   };
-&lt;script&gt;
+&lt;/script&gt;
         </pre>
       </section>
       <section>
@@ -320,7 +320,7 @@
     // Start watching the device availability again.
     videoElem.remote.watchAvailability(availabilityCallback);
   };
-&lt;script&gt;
+&lt;/script&gt;
         </pre>
       </section>
     </section>
