@@ -277,10 +277,10 @@
 &lt;script&gt;
   deviceBtn.onclick = () => {
     // Request the user to select a remote playback device.
-    videoElem.remote.prompt()
-      // Update the UI and monitor the connected state.
-      .then(updateRemotePlaybackState);
-      // Otherwise, the user cancelled the selection UI or no screens were found.
+    // The state change handlers in the next example update the UI.
+    videoElem.remote.prompt().catch(error => {
+      console.error(error);
+    });
   };
 &lt;script&gt;
         </pre>
